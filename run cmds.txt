@@ -1,0 +1,46 @@
+Got it 👍 You want the URLs (addresses) to open in your browser so you can show/demo each part just like in your PDF.
+Here’s the full list:
+
+🔹 Browser Addresses for Demo
+
+Django Admin Panel (login with superuser username & password):
+👉 http://127.0.0.1:8000/admin/
+
+After login → click Customers to see all registered customers.
+
+Click Loans to see all created loans.
+
+Register Customer (API)
+👉 http://127.0.0.1:8000/register/
+
+In browser, Django REST Framework will show you a form.
+
+Fill details like first_name, last_name, age, monthly_income, phone_number.
+
+Click POST → you’ll see JSON response with new id.
+
+Check Eligibility (API)
+👉 http://127.0.0.1:8000/check-eligibility/
+
+Enter customer_id (from Register step), loan_amount, tenure, interest_rate.
+
+Click POST → it shows credit score, approval status, corrected interest rate, EMI.
+
+Create Loan (API)
+👉 http://127.0.0.1:8000/create-loan/
+
+Enter same details (customer_id, loan_amount, tenure, interest_rate).
+
+Click POST → you’ll see "approved": true and a new loan_id.
+
+View Loans (API)
+👉 Replace <customer_id> with actual ID (example: 3)
+👉 http://127.0.0.1:8000/view-loans/3/
+
+This shows all loans of that customer.
+
+✅ That’s it! These 5 links are your entire demo flow.
+
+Use Admin link for backend screenshots.
+
+Use API links for Register → Eligibility → Loan → View.

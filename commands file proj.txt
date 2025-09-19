@@ -1,0 +1,24 @@
+cd C:\Users\HP\credit-approval
+.\venv\Scripts\Activate.ps1
+python manage.py runserver
+
+
+
+Open PowerShell Window 2.
+
+Go to your project folder:
+
+cd C:\Users\HP\credit-approval
+
+
+Activate venv:
+
+.\venv\Scripts\Activate.ps1
+
+
+Run your script:
+
+.\demo.ps1
+
+
+✅ This will automatically run all steps one by one and print the results
